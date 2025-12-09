@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contracts</title>
+</head>
+<body>
+    <h1>Contracts</h1>
+
+    <ul>
+        {% for contract in contracts %}
+            <li>
+                {{ contract.title }} — ends on {{ contract.end_date }}
+            </li>
+        {% empty %}
+            <li>No contracts found.</li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
